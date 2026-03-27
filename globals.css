@@ -1,0 +1,25 @@
+# KampüsPass
+
+KampüsPass için Vercel'e atılabilir Next.js proje dosyası.
+
+## Kurulum
+
+```bash
+npm install
+npm run dev
+```
+
+## Vercel'e yükleme
+
+1. Dosyaları GitHub'a yükle.
+2. Vercel'de `Add New Project` seç.
+3. Repo'yu bağla.
+4. Framework olarak Next.js otomatik algılanır.
+5. Deploy et.
+
+## Yerel build
+
+```bash
+npm run build
+npm run start
+```
